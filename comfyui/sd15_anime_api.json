@@ -18,7 +18,7 @@
   "3": {
     "class_type": "CLIPTextEncode",
     "inputs": {
-      "text": "masterpiece, best quality, 1girl, belfast (azur lane), maid, silver hair, blue eyes, smile, upper body",
+      "text": "masterpiece, best quality, 1girl, original character, maid, silver hair, blue eyes, smile, upper body",
       "clip": [
         "2",
         0
